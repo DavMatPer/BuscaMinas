@@ -1,0 +1,39 @@
+Para la selección de minas:
+    Se puede hacer que el usuario diga si quiere señalar la mina o cavar
+
+Cavar:
+    Se ve el valor de la casilla y sew coloca en el campo en las coordenadas de la casilla
+    Si el valor es cero se abren las de alrededor de el y continua hasta que no haya más ceros
+
+Señalar:`
+
+Elementos Que Quiero Mejorar:  
+# Meta
+x Meta cumplida
+
+x 1_ Que el primer tiro siempre sea salva
+x 2_ Poder desactivar minas, ya desactive las minas tiene un error que no se puede desseñalar, pero ahi veremos
+x 3_ Si la casilla tiene a su alrededor desactivadas las minas que debe de tener escarvar todo automáticamente
+# 4_ Pistas (limitadas y con condiciones)
+# 5_ Guardado automático
+    Ya tengo para que guarde los datos automáticamente pero no se como iniciar la partida donde lo deje
+
+    Los datos que necesito al guardar son: (están guardados en ese orden)
+        casillas visitas: las casillas que ya cave y valoré
+        casillas identificadas: las casillas que están señaladas como si tuvieran minas
+        alto:
+        ancho:
+        posiciones de las minas( coordenadas del programa)
+
+    Ya tengo la idea para el iniciar el juego desde una partida guardada:
+        si el juego fue interrumpido a la mitad se guardan automáticamente los datos anteriores
+        si el juego llego al final en el mismo archivo de los datos se reescribe todo con finalizado
+
+    Para saber si se inicia partida guardada o no solo hay que verificar si la primera linea es 'finalizado'
+    si es finalizado, se juega desde el inicio
+    si no es finalizado =, se juega con los datos ya guardados
+
+    Cómo programar esa condición?
+    Cómo hacer que los datos guardados desarrollen el juego hasta donde se quedo?
+
+
